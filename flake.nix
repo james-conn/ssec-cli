@@ -1,6 +1,6 @@
 {
 	inputs = {
-		nixpkgs.url = "github:nixos/nixpkgs/release-26.05";
+		nixpkgs.url = "github:nixos/nixpkgs/release-26.11";
 		flake-utils.url = "github:numtide/flake-utils";
 		crane.url = "github:ipetkov/crane";
 	};

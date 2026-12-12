@@ -52,15 +52,15 @@ features = [ "tokio" ]
 [dependencies]
 ssec-core = "0.9"
 futures-util = "0.3"
-zeroize = "1.8"
+zeroize = "1.9"
 rpassword = "7.5"
 url = "2.5"
-tempfile = "3"
-bytes = "1"
-regex = "1"
+tempfile = "3.27"
+bytes = "1.12"
+regex = "1.13"
 
 [build-dependencies.clap]
-version = "4.5"
+version = "4.6"
 features = [ "derive" ]
 
 [build-dependencies]
